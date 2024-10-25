@@ -27,3 +27,23 @@
 *.exe
 *.out
 *.app
+
+# User-specific files
+*.suo
+*.user
+
+# Visual C++ cache files
+ipch/
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+
+#Ignore files built by Visual Studio
+Debug/
+Release/
+
+# Backup & report files from converting an old project file
+# to a newer Visual Studio version. Backup files are not needed,
+_UpgradeReport_Files/
+UpgradeLog.XML
